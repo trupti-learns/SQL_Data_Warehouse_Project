@@ -52,41 +52,8 @@ The project follows a three-layer Medallion Architecture, where data progressive
 - Supports business reporting and data-driven decision-making.
 
 ### Overall Data Flow
+![data flow](imp_doc/data_flow.png)
 
-```text
-       SOURCE SYSTEMS
-      ┌───────────────┐
-      │      ERP      │
-      │      CRM      │
-      └───────┬───────┘
-              │
-              ▼
-      ┌───────────────┐
-      │ BRONZE LAYER  │
-      │  Raw Data     │
-      │  Ingestion    │
-      └───────┬───────┘
-              │
-              ▼
-      ┌───────────────┐
-      │ SILVER LAYER  │
-      │ Data Cleaning │
-      │ Transformation│
-      └───────┬───────┘
-              │
-              ▼
-      ┌───────────────┐
-      │  GOLD LAYER   │
-      │ Analytical    │
-      │ Data Modeling │
-      └───────┬───────┘
-              │
-              ▼
-      ┌───────────────┐
-      │ BUSINESS      │
-      │ ANALYTICS     │
-      └───────────────┘
-```
 
 ## 🔄 ETL Workflow
 
