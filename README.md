@@ -57,13 +57,9 @@ The project follows a three-layer Medallion Architecture, where data progressive
 
 ## 🔄 ETL Workflow
 
-The warehouse follows the ETL process:
+![The warehouse follows the ETL process](imp_doc/ETL.png):
 
-| Stage | Description |
-|---|---|
-| Extract | Collect raw datasets from ERP and CRM systems. |
-| Transform | Clean, standardize, validate, and integrate data. |
-| Load | Store processed data in the appropriate warehouse layers. |
+
 
 This workflow helps convert data from multiple operational systems into a consistent structure suitable for analysis.
 
